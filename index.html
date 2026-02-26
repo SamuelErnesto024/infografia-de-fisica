@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electromagnetismo - Nivel Dios</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- FONDO DE PARTÍCULAS -->
+<canvas id="particles"></canvas>
+
+<!-- HEADER -->
+<header class="hero">
+    <h1>⚡ Electromagnetismo Avanzado</h1>
+    <p>Simulación Científica Interactiva - Nivel Dios</p>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+    <a href="#intro">Introducción</a>
+    <a href="#campo">Campo</a>
+    <a href="#ondas">Ondas</a>
+    <a href="#calc">Calculadora</a>
+    <a href="#lab">Laboratorio</a>
+</nav>
+
+<!-- INTRO -->
+<section id="intro" class="section">
+    <h2>Introducción Científica</h2>
+    <p>
+        El electromagnetismo estudia la interacción entre cargas eléctricas y campos magnéticos.
+        Es una de las cuatro fuerzas fundamentales de la física.
+    </p>
+
+    <div class="grid-2">
+        <div class="card">
+            <h3>Corriente Eléctrica</h3>
+            <p>Movimiento de electrones a través de un conductor.</p>
+        </div>
+
+        <div class="card">
+            <h3>Campo Magnético</h3>
+            <p>Región donde actúan fuerzas magnéticas.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CAMPO -->
+<section id="campo" class="section">
+    <h2>Campo Magnético</h2>
+
+    <div class="formula-box">
+        B = μ₀ · (I / 2πr)
+    </div>
+
+    <canvas id="campoCanvas"></canvas>
+
+    <button onclick="activarCampo()">Activar Campo</button>
+</section>
+
+<!-- ONDAS -->
+<section id="ondas" class="section">
+    <h2>Ondas Electromagnéticas</h2>
+
+    <canvas id="waveCanvas"></canvas>
+
+    <div class="control">
+        <label>Frecuencia:</label>
+        <input type="range" id="freq" min="1" max="50" value="5">
+        <span id="freqValue">5</span>
+    </div>
+</section>
+
+<!-- CALCULADORA -->
+<section id="calc" class="section">
+    <h2>Calculadora de Fuerza Magnética</h2>
+
+    <div class="calc-grid">
+        <input id="corriente" placeholder="Corriente (I)">
+        <input id="longitud" placeholder="Longitud (L)">
+        <input id="campoB" placeholder="Campo (B)">
+    </div>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultado" class="resultado"></div>
+</section>
+
+<!-- LAB -->
+<section id="lab" class="section">
+    <h2>Laboratorio Visual</h2>
+
+    <div class="lab-grid">
+        <!-- MUCHOS ELEMENTOS REALES -->
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+        <div class="lab-box"></div>
+    </div>
+</section>
+
+<!-- EXTRA CONTENIDO PARA NIVEL -->
+<section class="section">
+    <h2>Aplicaciones</h2>
+    <ul>
+        <li>Motores eléctricos</li>
+        <li>Generadores</li>
+        <li>Transformadores</li>
+        <li>Telecomunicaciones</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>Leyes Fundamentales</h2>
+    <p>Ley de Faraday</p>
+    <p>Ley de Ampere</p>
+    <p>Ley de Gauss</p>
+</section>
+
+<footer>
+    <p>Proyecto Científico 6to - Grupo:Samuel, Engel, Aneudy, Jheremy, Aran y Jhordany</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
